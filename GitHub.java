@@ -19,6 +19,7 @@ public class GitHub {
         9) can able to see main -> main
         10) git status -> to check the status of the file
         11) git log -> to check the history of the file
+        Change directory commands:
         12) change to previous directory using(like back button) : cd -
         13) cd .. -> to move up one level in the folder hierarchy
         14) cd ../.. -> to move up two levels in the folder hierarchy
