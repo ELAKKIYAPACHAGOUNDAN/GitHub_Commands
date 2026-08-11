@@ -1,5 +1,3 @@
-package GitHub_Concepts;
-
 public class GitHub {
     public static void main(String[] args) {
         System.out.println("Hello GitHub");
@@ -19,6 +17,13 @@ public class GitHub {
         7) git branch -M main -> navigate to main branch
         8) git push origin main -> pushed to remote application(github)
         9) can able to see main -> main
+        10) git status -> to check the status of the file
+        11) git log -> to check the history of the file
+        12) change to previous directory using(like back button) : cd -
+        13) cd .. -> to move up one level in the folder hierarchy
+        14) cd ../.. -> to move up two levels in the folder hierarchy
+        15) cd or cd ~ -> to return directly to your Home directory
+ 
         */
 
     }
