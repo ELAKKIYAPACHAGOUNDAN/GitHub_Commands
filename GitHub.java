@@ -24,6 +24,26 @@ public class GitHub {
         13) cd .. -> to move up one level in the folder hierarchy
         14) cd ../.. -> to move up two levels in the folder hierarchy
         15) cd or cd ~ -> to return directly to your Home directory
+
+
+    Git File workflow: 
+    ************************
+        1. Working Directory (Localhost) -> You create or modify files in VS Code.
+        git add .
+            |
+            V
+
+        2. Staging Area -> Files are ready to be committed.
+        git commit 
+            |
+            V
+
+        3. Local Repository -> Changes are saved in your local Git repository.
+            |
+            V
+        git push
+
+        4. Remote Repository (GitHub) -> Your committed changes are uploaded to GitHub.
  
         */
 
